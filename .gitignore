@@ -1,0 +1,23 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# API keys and private configuration
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files and backups
+*.db
+*.sqlite3
+*.bak
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
